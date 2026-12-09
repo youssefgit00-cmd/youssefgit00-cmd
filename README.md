@@ -10,15 +10,6 @@
 
 </div>
 
-## Projects
-
-|                                                                              | What it does                                                                                                                      | Built with                      |
-| ---------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------- | ------------------------------- |
-| **[Multi-agent chat](https://github.com/youssefgit00-cmd/multi-agent-chat)** | Sends a single prompt to Llama, DeepSeek, Qwen and Gemma running locally, then lets them argue the answer out against each other. | Python, Docker, local LLMs      |
-| **[Meeting copilot](https://github.com/youssefgit00-cmd/meeting-copilot)**   | Live transcription with an LLM analysing the conversation while it happens, not after.                                            | Python, streaming STT, LLM APIs |
-| **[EnerGong](https://github.com/youssefgit00-cmd/energong)**                 | Hackathon build: homeowners with solar sell surplus power to nearby renters under retail price, or donate it to the council.      | Web stack, first hackathon      |
-| **[Portfolio site](https://youssefkandeel.com)**                             | Personal site, deployed and served on AWS.                                                                                        | S3, CloudFront, Route 53        |
-
 ## Toolbox
 
 <div align="center">
