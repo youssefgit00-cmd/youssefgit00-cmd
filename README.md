@@ -1,14 +1,6 @@
 <div align="center">
 
-<img src="name.svg" width="760" alt="Youssef Kandeel">
 
-<a href="https://www.credly.com/"><img src="https://img.shields.io/badge/AWS-SAA--C03-a2da00?style=for-the-badge&logo=amazonwebservices&logoColor=a2da00&labelColor=0a0a0a"></a> <a href="https://www.linkedin.com/in/youssef-kandeel-390529341/"><img src="https://img.shields.io/badge/LinkedIn-connect-a2da00?style=for-the-badge&logo=linkedin&logoColor=a2da00&labelColor=0a0a0a"></a> <a href="mailto:youssefgit00@gmail.com"><img src="https://img.shields.io/badge/Email-say%20hi-a2da00?style=for-the-badge&logo=maildotru&logoColor=a2da00&labelColor=0a0a0a"></a> <a href="https://youssefkandeel.com"><img src="https://img.shields.io/badge/Site-youssefkandeel.com-a2da00?style=for-the-badge&logo=amazons3&logoColor=a2da00&labelColor=0a0a0a"></a>
-
-<img src="marquee.svg" width="100%" alt="">
-
-<img src="terminal.svg" width="100%" alt="Youssef Kandeel — CS student, AWS SAA-C03, building projects, open to 2027 internships">
-
-</div>
 
 ## Toolbox
 
